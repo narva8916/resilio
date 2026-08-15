@@ -423,3 +423,7 @@ MIT
 ## Support
 
 For issues and feature requests, please use GitHub Issues.
+
+## Verificación de información
+
+Los registros nuevos se crean con `verification_status = unverified`. Los cambios de un registro vuelven a dejarlo no verificado. Solo usuarios autorizados con rol `pmu`, `coordinator` o `admin` pueden llamar a `PATCH /api/pins/:id/review` para verificar o mantener un registro no verificado.

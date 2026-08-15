@@ -1,5 +1,7 @@
 FROM node:22-alpine
 
+RUN apk add --no-cache bash
+
 WORKDIR /app
 
 # Install dependencies
@@ -23,4 +25,4 @@ RUN chmod +x init.sh
 EXPOSE 3000
 
 # Start the application
-CMD ["sh", "init.sh"]
+CMD ["bash", "init.sh"]
